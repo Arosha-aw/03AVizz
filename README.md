@@ -1,4 +1,4 @@
-# 03AViz – Code. Practice. Learn.
+# 03AVizz – Code. Practice. Learn.
 
 **A Python practice platform designed specifically for the Data Science & Visualization module.**
 
@@ -14,7 +14,7 @@ There are plenty of platforms to learn Python, but finding one that follows our 
 
 ![images/homepage.png](https://github.com/Arosha-aw/03AVizz/blob/6b830f6249e1ac23d68d6ea141d55b77494c658e/Interface%201.png)
 
-*03AViz Homepage*
+*03AVizz Homepage*
 
 ![images/practice.png](https://github.com/Arosha-aw/03AVizz/blob/6b830f6249e1ac23d68d6ea141d55b77494c658e/Interface%202.png)
 
@@ -52,11 +52,11 @@ Show off your learning progress! Share your earned badges on social media and le
 
 To make Python learning more accessible, practical, and enjoyable by connecting coding practice directly with what we learn in our university module.
 
-**125 questions. Different topics. One goal: Learn by doing.**
+**Customized questions. Different topics. One goal: Learn by doing.**
 
 ---
 
-## 🚀 Try 03AViz
+## 🚀 Try 03AVizz
 
 Start practising today:
 
@@ -66,12 +66,12 @@ Start practising today:
 
 ## 💬 Feedback & Suggestions
 
-Your feedback can help make 03AViz better. Suggestions, comments, and ideas for improvement are always welcome!
+Your feedback can help make 03AVizz better. Suggestions, comments, and ideas for improvement are always welcome!
 
 ---
 
 <p align="center">
   Made with ❤️ for learning Python.
   <br>
-  <strong>03AViz – Code. Practice. Learn.</strong>
+  <strong>03AVizz – Code. Practice. Learn.</strong>
 </p>
